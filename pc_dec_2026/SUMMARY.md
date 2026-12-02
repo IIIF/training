@@ -7,7 +7,6 @@
   - [Exercise](day-one/guides.md)
 
 ## IIIF Images 
-- [Introduction](day-two/README.md)
 - [Image API](day-two/image-api.md)
    - [Identifier](day-two/image-api/identifier.md)
    - [Region](day-two/image-api/region.md)
@@ -21,17 +20,15 @@
 - [Getting started](day-two/image-servers/README.md)
    - [Hosted - Internet Archive](day-two/image-servers/iiif-hosting-ia.md)
 
-## IIIF Manifests - Books / Manuscripts / Newspapers etc
+## IIIF Manifests 
 - [Presentation API](day-three/README.md)
     - [Create a Manifest with the Digirati Manifest Editor](day-three/digirati-editor/README.md)
-       - [Create video Manifest](day-three/digirati-editor/Add_video_manifest.md)
-    - [Setup your environment](day-three/visual_studio_setup/README.md)
-    - [Edit a Manifest](day-three/edit-a-manifest/README.md)
-    - [Add Structure](day-three/ranges/README.md)
-    - [Publishing your manifest](day-three/workbench/README.md)
+    - [Create video Manifest](day-three/digirati-editor/Add_video_manifest.md)
+- [PCW IIIF Implementation](iiif_pcw.md)
+- [Allmaps](umn-allmaps/allmaps.md)
+- [Create an Exhibit](exhibit/exhibit.md)
 
 ## Basic Annotations
-- [Introduction](day-four/README.md)
 - [Annotations](day-four/annotations-and-annotation-lists.md)
   - [Annotating with Mirador](day-four/annotations-exercises.md)
   - [Annotating Stores](day-four/annotations-stores.md)
@@ -40,3 +37,5 @@
   - [Downloading and linking your annotations](day-four/immarkus-linking.md)
 
 ## Annotations use cases  
+
+- [Annotation use cases](anno-use-case.md)
