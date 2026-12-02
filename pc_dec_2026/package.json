@@ -10,6 +10,7 @@
   "license": "ISC",
   "description": "",
   "devDependencies": {
+    "gitbook-plugin-toggle-chapters": "^0.0.3",
     "honkit": "^7.3.0"
   }
 }

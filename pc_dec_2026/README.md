@@ -20,15 +20,17 @@ To aid the training staff from the PCW will provide:
 | Session | Content |
 |----------|----------|
 | 10:00 - 11:00 | Using IIIF - A user perspective 1 hour <ul><li>Introduction to IIIF tools</li><li>Comparing content</li><li>Finding a PCW manifest and opening it in a different viewer.</li></ul> |
+| 11:00 - 11:15 | Break |
 | 11:15 - 12:30 | IIIF Images <ul><li>Inspecting a IIIF Image</li><li>IIIF Image setup</li></ul> |
 | 12:30 - 13:30 | Lunch |
-| 13:30 - 15:00 | IIIF Manifests - Books / Manuscripts / Newspapers etc. <ul><li>Basics of a Manifest </li><li>Creating a manifest using the Digirati Manifest editor </li><li>Creating a AV Manifest </li><li>Discussion of PCW IIIF Implementation </li></ul>|
+| 13:30 - 15:00 | IIIF Manifests - Books / Manuscripts / Newspapers etc. <ul><li>Basics of a Manifest </li><li>Creating a manifest using the Digirati Manifest editor </li><li>Creating an AV Manifest </li><li>Discussion of PCW IIIF Implementation </li></ul>|
 
 ## Thursday 3rd December
 
 | Session | Content |
 |----------|----------|
 | 10:00 - 11:00 | Annotations <ul><li>Looking at the NLW book of remembrance use case </li><li>Annotating PCW content using IMMARKUS</li></ul> |
+| 11:00 - 11:15 | Break |
 | 11:15 - 12:30 | Annotations <ul><li>Cookbooks and linking to Wikidata </li><li>NLW Crowdsourcing use cases</li><li>Flickr folksonomy tags</li><li>Transcriptions </li></ul> |
 | 12:30 - 13:30 | Lunch |
 | 13:30 - 15:00 | Open discussion and questions | 
